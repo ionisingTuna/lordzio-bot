@@ -47,9 +47,9 @@ There is a three-second countdown before mouse input. Ctrl+C or moving the point
 flowchart LR
     Screen[Desktop frame or saved screenshot] --> Match[Template matching]
     Templates[PNG crops] --> Match
+    Match --> Planner[Control mode]
+    Planner --> Input[Move or click]
     Match --> Report[Print matching coordinates]
-    Match --> Planner[Decision loop in control mode]
-    Planner --> Input[At most one input per desktop frame]
 ```
 
 ## Setup at a glance
