@@ -2,6 +2,14 @@
 
 An experimental Python helper for Lords.io that recognises screen templates for coins, mines, houses and units. It uses pixels, not a game API. Matching works with saved screenshots and does not send mouse input by default. The legacy templates may not match the current game or your display scale.
 
+## Screenshots
+
+Synthetic examples with fictional data.
+
+![Synthetic test map with template matches for coins, a mine, houses and units](screenshots/template-matches.png)
+
+![Synthetic terminal report listing matched templates and centre coordinates](screenshots/match-report.png)
+
 ## Setup
 
 Use Python 3.10 or later. In the repository directory:
