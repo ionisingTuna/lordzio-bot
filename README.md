@@ -1,5 +1,7 @@
 # lordzio-bot
 
+> Promo video: [Watch the 8 second promo](promo/promo.mp4)
+
 An experimental Python helper for Lords.io that recognises screen templates for coins, mines, houses and units. It uses pixels, not a game API. Matching works with saved screenshots and does not send mouse input by default. The legacy templates may not match the current game or your display scale.
 
 ## Setup
