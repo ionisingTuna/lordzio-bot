@@ -32,6 +32,29 @@ python bot.py --image screenshot.png
 
 The output lists matched template names and their centre coordinates, or `No templates matched`. The PNG templates sit beside `bot.py`. Use `--templates /path/to/templates` for your own crops, keeping the filenames the same. Crop at the same pixel scale as the screenshot. The matcher does not adapt to scaling, rotation or changed artwork.
 
+## Verify your own crops offline
+
+Use PNG screenshots you captured manually at the same browser zoom and display
+scale. Pick three different frames: one to crop from, one in which the same
+target is visible, and one with similar scenery but no target. This avoids
+mistaking a match against its source image for reliable detection.
+
+```sh
+python calibrate.py crop capture.png coin_1.png 100 80 24 20
+python calibrate.py check coin_1.png --present 272,136=coin-visible.png --absent no-coin.png
+```
+
+Replace the example coordinates with your crop rectangle and the expected centre
+in the check screenshot. Add more `--present X,Y=FILE` and `--absent FILE` cases
+for different backgrounds. `check` prints the best score and centre for each
+frame, and exits nonzero if it misses the expected centre or detects a false
+positive. Keep screenshots and artwork local. These commands never open a game,
+capture a screen or send input. Template matching does not resize or rotate crops.
+
+The official browser game displayed its hero screen during verification, but a
+playable session and the current gameplay artwork were not confirmed. Do not use
+the legacy mouse helper against a public multiplayer match.
+
 ## Desktop smoke test
 
 ```sh
