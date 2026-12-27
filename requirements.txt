@@ -1,4 +1,4 @@
-Pillow==12.2.0
+Pillow==13.0.0
 PyScreeze==1.0.1
 opencv-python-headless==4.13.0.92
 PyAutoGUI==0.9.54
